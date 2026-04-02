@@ -2,6 +2,8 @@
 name = "embassy-multiplexer"
 version = "0.2.0"
 edition = "2024"
+description = "Embassy Multiplexer Library for RP2040/RP235x chips"
+license = "GPL-2.0"
 
 [dependencies]
 # Cortex-M 
@@ -17,7 +19,7 @@ embassy-executor = { version = "0.9", features = [
   "executor-thread",
   "defmt",
   ] }
-  
+
 embassy-time = { version = "0.5.0", features = [
   "defmt",
   #"defmt-timestamp-uptime-tus", # for microsecond disp
