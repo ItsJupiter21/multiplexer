@@ -1,24 +1,34 @@
-# Differences from the original template:
+# multiplexer
 
-- Remove risc-V support
-- Add 4mb flash option
-- better defmt support
-- vsc settings and debug config
-- Minor changes
-- add probe-rs option on config.toml
+A Rust library for multiplexing signals in embedded systems.
 
-# Pico 2 Template
-A Rust project template for Raspberry Pi Pico 2 (RP2350) development.
+## Description
+
+This crate provides utilities for handling multiple input/output signals efficiently in resource-constrained embedded environments.
+
+## Installation
+
+```toml
+[dependencies]
+multiplexer = "0.1.0"
+```
 
 ## Usage
 
-Generate a new project:
+```rust
+use multiplexer::Multiplexer;
 
-```sh
-cargo generate --git https://github.com/ItsJupiter21/pico2-template.git
+    let mut adc = Adc::new(p.ADC, Irqs, AdcConfig::default());
+
+    let mut plex = Multiplex::new(p.PIN_19, p.PIN_18, p.PIN_17, p.PIN_16, p.PIN_20, p.PIN_28);
+    let result = plex.read_channel(i, &mut adc).await.unwrap();
+
 ```
 
-## Options
+## Contributing
 
-- HAL: Choose between Embassy (async) or rp-hal
-- defmt logging: Optional debugging support
+Contributions are welcome! Please open an issue or submit a pull request.
+
+## License
+
+Licensed under GPL-2.0

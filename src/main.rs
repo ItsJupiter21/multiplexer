@@ -18,7 +18,7 @@ use panic_probe as _;
 use defmt::info;
 use defmt_rtt as _;
 
-use embassy_multiplexer::multiplexer::{self, Multiplex};
+use embassy_multiplexer::multiplexer::Multiplex;
 
 /// Tell the Boot ROM about our application
 #[unsafe(link_section = ".start_block")]
