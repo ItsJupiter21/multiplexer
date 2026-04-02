@@ -1,6 +1,6 @@
 [package]
 name = "embassy-multiplexer"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 description = "Embassy Multiplexer Library for RP2040/RP235x chips"
 license = "GPL-2.0"

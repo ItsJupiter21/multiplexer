@@ -366,7 +366,7 @@ dependencies = [
 
 [[package]]
 name = "embassy-multiplexer"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "cortex-m",
  "cortex-m-rt",

@@ -22,9 +22,9 @@ pub mod multiplexer {
     use defmt::trace;
     use defmt_rtt as _;
 
+    /// Multiplexer select pins, s0-s3
+    /// s0 is the least significant bit
     pub struct Multiplex<'a> {
-        /// Multiplexer select pins, s0-s3
-        /// s0 is the least significant bit
         s0: Output<'a>,
         s1: Output<'a>,
         s2: Output<'a>,
