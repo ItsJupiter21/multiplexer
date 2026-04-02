@@ -1,5 +1,5 @@
 [package]
-name = "multiplexer"
+name = "embassy-multiplexer"
 version = "0.2.0"
 edition = "2024"
 
@@ -17,6 +17,7 @@ embassy-executor = { version = "0.9", features = [
   "executor-thread",
   "defmt",
   ] }
+  
 embassy-time = { version = "0.5.0", features = [
   "defmt",
   #"defmt-timestamp-uptime-tus", # for microsecond disp
